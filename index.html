@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Check Proxy — SeuNome</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Check Proxy — SeuNome</h1>
+      <form id="checkForm">
+        <input id="proxyInput" placeholder="host:port:user:pass ou host:port" />
+        <button type="submit">Consultar</button>
+      </form>
+      <div id="lastUpdate">Última atualização: —</div>
+    </header>
+
+    <section class="cards">
+      <div class="card">Tráfego Disponível<br><strong id="avail">—</strong></div>
+      <div class="card">Tráfego Usado<br><strong id="used">—</strong></div>
+      <div class="card">Tráfego Total<br><strong id="total">—</strong></div>
+    </section>
+
+    <section class="details" id="details" hidden>
+      <h2>Detalhes da Proxy</h2>
+      <div class="row"><label>Host</label><div id="hostVal">—</div></div>
+      <div class="row"><label>Porta</label><div id="portVal">—</div></div>
+      <div class="row"><label>Usuário</label><div id="userVal">—</div></div>
+      <div class="row"><label>Senha</label><div id="passVal">—</div></div>
+      <div class="row"><label>Resultado RAW</label><pre id="raw">—</pre></div>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
